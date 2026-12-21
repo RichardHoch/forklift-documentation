@@ -16,15 +16,6 @@ Considerations::
 * {project-short} does not support migrating VMware Non-Volatile Memory Express (NVMe) disks.
 * If you specify a non-default maximum transmission unit (MTU) value for your migration network, you must use the same MTU value in the {ocp-short} transfer network. For more information about the {ocp-short} transfer network, see xref:proc_creating-plan-wizard-vmware_vmware[Creating a {vmw} vSphere migration plan using the {project-short} wizard].
 
-.Prerequisites
-
-* Create a {vmw} Virtual Disk Development Kit (VDDK) image in a secure registry accessible to all clusters. VDDK is required for warm migrations and VMs backed by {vmw} vSAN. For cold migrations, VDDK is optional but accelerates the migration process. For more information, see xref:proc_creating-vddk-image_mtv[Creating a VDDK image].
-+
-[NOTE]
-====
-You can configure the provider without VDDK if you are only performing cold migrations of VMs that are not backed by vSAN, but VDDK is strongly recommended to improve migration performance and reliability.
-====
-
 .Procedure
 
 . Access the *Create provider* page for {vmw} by doing one of the following:
@@ -56,7 +47,7 @@ You can migrate VMs from:
 +
 * *Enter an existing image path:* In the *VDDK init image* field, enter the image path in the format `<registry_route_or_server_path>/vddk:<tag>`.
 * *Upload a VDDK archive:* Click *Browse* next to *VDDK init image archive*, select the archive file, click *Select*, and then click *Upload*. The *VDDK init image archive* text box displays the URL of the uploaded archive.
-* *Skip VDDK:* Select *Skip {vmw} Virtual Disk Development Kit (VDDK) SDK acceleration (not recommended)*. Only skip VDDK if you are performing cold migrations of VMs that are not backed by vSAN.
+* *Skip VDDK:* Select *Skip {vmw} Virtual Disk Development Kit (VDDK) SDK acceleration*. VDDK SDK acceleration is optional.
 +
 For more information about creating a VDDK image, see xref:proc_creating-vddk-image_mtv[Creating a VDDK image].
 

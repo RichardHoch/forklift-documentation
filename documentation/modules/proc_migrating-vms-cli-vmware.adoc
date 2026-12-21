@@ -103,7 +103,7 @@ Specifies the namespace for the resource. Use +{namespace}+ for the {project-sho
 Specifies the URL of the API endpoint, for example, `https://<vCenter_host>/sdk`.
 
 `<VDDK_image>`::
-Specifies the VDDK image. This is an optional field, but it is strongly recommended to create a VDDK image to accelerate migrations. Follow OpenShift documentation to specify the VDDK image you created.
+Specifies the VDDK image. Optional. Follow OpenShift documentation to specify the VDDK image if you create one.
 
 `sdkEndpoint`::
 Specifies the URL used by the provider's SDK. Options: `vcenter` or `esxi`.
