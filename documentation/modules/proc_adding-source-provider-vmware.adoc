@@ -49,6 +49,14 @@ You can migrate VMs from:
 * *Upload a VDDK archive*: Upload the VDDK archive.
 * *Skip for now*: Continue without a VDDK image. A warning that advises you to use a VDDK image might appear, but you can proceed without providing one.
 
+[IMPORTANT]
+====
+Warm migrations and raw copy migrations require a streaming image unless they use `copy-appliance` or storage copy offload. You can use `go-nfc` as an alternative to VDDK. This requirement is not based on datastore type. Cold conversion can skip VDDK without usig `go-nfc` instead. 
+====
+
+Update the “Skip for now” guidance to state that warm and raw-copy migrations require a streaming image unless using copy-appliance or offload, and identify VDDK and go-nfc as alternatives. Clarify that cold conversion can skip VDDK and that this requirement is not based on datastore type.
+
+
 . Enter the provider credentials:
 +
 * *Username*: vCenter user or ESXi user, for example, `user@vsphere.local`

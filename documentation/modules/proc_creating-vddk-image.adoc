@@ -7,7 +7,7 @@
 = Creating a VDDK image
 
 [role="_abstract"]
-Creating a {vmw} Virtual Disk Development Kit (VDDK) is optional.
+Creating a {vmw} Virtual Disk Development Kit (VDDK) image is optional.
 
 The VDDK package contains symbolic links, therefore, the procedure of creating a VDDK image must be performed on a file system that preserves symbolic links (symlinks).
 

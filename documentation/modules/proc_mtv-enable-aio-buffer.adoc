@@ -42,7 +42,7 @@ forklift-controller-667f57c8f8-qllnx
 ...
 ----
 
-. In the +{namespace}+ namespace, edit the `ForkliftController` custom resource (CR) by performing the following steps:
+. If you are using a VDDK image in your migration, in the +{namespace}+ namespace, edit the `ForkliftController` custom resource (CR) by performing the following steps:
 
 .. Access the `ForkliftController` CR for editing by running the following command:
 +
@@ -66,7 +66,7 @@ virt_v2v_extra_conf_config_map: "perf"
 {oc} -n {namespace} create cm perf
 ----
 
-. Convert the desired buffer configuration values to Base64. For example, for 16/4, run the following command:
+. If you are using a VDDK image in your migration, convert the desired buffer configuration values to Base64. For example, for 16/4, run the following command:
 +
 [source,terminal]
 ----
@@ -93,7 +93,7 @@ metadata:
   namespace: {namespace}
 ----
 
-. Restart the `forklift-controller` pod to apply the new configuration.
+. If you are using a VDDK image in your migration, restart the `forklift-controller` pod to apply the new configuration.
 
 . Ensure the `VIRT_V2V_EXTRA_ARGS` environment variable reflects the updated settings.
 
