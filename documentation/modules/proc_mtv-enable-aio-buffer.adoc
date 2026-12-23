@@ -51,7 +51,7 @@ forklift-controller-667f57c8f8-qllnx
 {oc} edit forkliftcontroller -n {namespace}
 ----
 
-.. Add the following lines to the `spec` section of the `ForkliftController` CR:
+.. Add the following lines to the `spec` section of the `ForkliftController` CR. Add the first line only if you are using VDDK in your migration:
 +
 [source,terminal]
 ----
@@ -97,7 +97,7 @@ metadata:
 
 . Ensure the `VIRT_V2V_EXTRA_ARGS` environment variable reflects the updated settings.
 
-. Run a migration plan and check the logs of the migration pod. Confirm that the AIO buffer settings are passed as parameters, particularly the `--vddk-config` value.
+. Run a migration plan and check the logs of the migration pod. Confirm that the AIO buffer settings are passed as parameters, particularly the `--vddk-config` value, if you use VDDK in your migration.
 +
 For example, if you run the following command:
 +
@@ -106,7 +106,7 @@ For example, if you run the following command:
 exec: /usr/bin/virt-v2v … --vddk-config /mnt/extra-v2v-conf/input.conf
 ----
 +
-The logs include a section similar to the following, if `debug_level = 4`:
+The logs include a section similar to the following, if `debug_level = 4` and you use VDDK in your migration:
 +
 [source,terminal]
 ----

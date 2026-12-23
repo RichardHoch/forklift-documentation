@@ -21,10 +21,10 @@ the development process.
 
 .Prerequisites
 
-* {vmw} vSphere source provider configured in {project-short}.
-* {vmw} Virtual Disk Development Kit (VDDK) configured for the source provider.
-* Changed Block Tracking (CBT) must be enabled.
-* Cluster resources to run inspection worker pods.
+* {vmw} vSphere source provider configured in {project-short}
+* {vmw} Virtual Disk Development Kit (VDDK) or `go-nfc` configured, as required for the source provider
+* Changed Block Tracking (CBT) must be enabled
+* Cluster resources to run inspection worker pods
 * `oc` CLI tool installed
 * Access to the {ocp-short} cluster
 

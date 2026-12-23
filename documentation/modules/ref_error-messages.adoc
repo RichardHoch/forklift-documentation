@@ -45,8 +45,4 @@ Review common error messages encountered during migration. For detailed resoluti
 |`Cannot derive SVM to use; please specify SVM in config file`
 |Displayed during storage copy offload operations with NetApp storage when ONTAP is not configured correctly.
 |xref:ref_troubleshooting-storage-copy-offload_{context}[Troubleshooting storage copy offload]
-
-|`Migration failed: VDDK image required for vSAN storage`
-|Displayed when a VM is backed by {vmw} vSAN storage and no VDDK image is configured. VDDK is mandatory for vSAN migrations.
-|xref:proc_troubleshooting-vddk-required-vsan_{context}[Resolving VDDK vSAN errors]
 |===

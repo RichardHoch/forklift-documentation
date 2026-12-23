@@ -17,7 +17,7 @@ You enable storage copy offload by configuring the storage map in your migration
 
 The storage copy offload feature has unique configuration prerequisites. You can review these requirements in "Planning and running storage copy offload migrations". A link to this topic is available in the "Additional resources" section at the end of this module. After you configure your system, you can migrate plans by using storage copy offload from either the {project-short} UI or the CLI. The procedures for migrating {vmw} VMs include instructions for storage copy offload.
 
-You must ensure that your migration plans do not mix VDDK mappings with copy-offload mappings. Because the migration controller copies disks either through CDI volumes (VDDK) or through Volume Populators (copy-offload), all storage pairs in the plan must either include copy-offload details (a `Secret` + product) or exclude them entirely. Otherwise, the plan fails.
+Do not mix copy-offload with VDDK (or other CDI-based) disk transfer in the same plan. MTV copies disks either with CDI or with volume populators (copy-offload), not both. Every storage map pair in the plan must either set copy-offload (`Secret` and product) or leave it unset. A mix causes the plan to fail.
 
 For storage copy offload migrations, especially performance-sensitive migrations, it is strongly recommended to delete any preexisting snapshots before you start the migration.
 

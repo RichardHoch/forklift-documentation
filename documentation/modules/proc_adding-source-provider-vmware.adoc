@@ -43,13 +43,11 @@ You can migrate VMs from:
 ** An ESX/ESXi server managed by vCenter (bypassing vCenter)
 * *URL*: URL of the SDK endpoint. Ensure that the URL includes the `sdk` path, usually `/sdk`. For vCenter, use `https://vCenter-host-example.com/sdk`. For ESXi, use `https://esxi-host-example.com/sdk`. If you specify a certificate for FQDN, the value of this field must match the FQDN in the certificate.
 
-. Configure the *VDDK init image* field by doing one of the following:
+. Configure *Disk transfer method* by selecting one of the following options:
 +
-* *Enter an existing image path:* In the *VDDK init image* field, enter the image path in the format `<registry_route_or_server_path>/vddk:<tag>`.
-* *Upload a VDDK archive:* Click *Browse* next to *VDDK init image archive*, select the archive file, click *Select*, and then click *Upload*. The *VDDK init image archive* text box displays the URL of the uploaded archive.
-* *Skip VDDK:* Select *Skip {vmw} Virtual Disk Development Kit (VDDK) SDK acceleration*. VDDK SDK acceleration is optional.
-+
-For more information about creating a VDDK image, see xref:proc_creating-vddk-image_mtv[Creating a VDDK image].
+* *Specify a VDDK image URL*: Enter the image URL.
+* *Upload a VDDK archive*: Upload the VDDK archive.
+* *Skip for now*: Continue without a VDDK image. A warning that advises you to use a VDDK image might appear, but you can proceed without providing one.
 
 . Enter the provider credentials:
 +
