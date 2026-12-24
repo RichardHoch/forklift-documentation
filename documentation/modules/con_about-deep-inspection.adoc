@@ -34,7 +34,7 @@ Considerations::
 
 * Deep Inspection takes longer than standard inspection. It creates a VM snapshot and inspects the base disks, then performs detailed analysis.
 * Inspection time depends on VM disk size and cluster resources.
-* Deep Inspection requires an image streamer such as {vmw} Virtual Disk Development Kit (VDDK) or `go-nfc`. `go-nfc` is automatically installed with the {project-short} Operator.
+* Deep Inspection requires a disk streaming image such as {vmw} Virtual Disk Development Kit (VDDK) or `go-nfc`. The {project-short} Operator ships the `go-nfc` image, but you must set the streaming image on the Conversion (`spec.vddkImage`) or source provider. Deep Inspection does not use the global `GO_NFC_IMAGE` setting alone.
 
 == Inspection methods
 
