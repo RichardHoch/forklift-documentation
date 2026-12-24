@@ -51,7 +51,7 @@ You can migrate VMs from:
 +
 [IMPORTANT]
 ====
-Cold conversion can skip VDDK and do not need an alternative to it.
+Cold conversion can skip VDDK and does not need an alternative to it.
 Warm migrations and raw copy migrations require a streaming image unless they use `copy-appliance` or storage copy offload. You can use `go-nfc` as an alternative to VDDK. This requirement is not based on datastore type.  
 ====
 
